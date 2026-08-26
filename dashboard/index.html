@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FunEvents — Your NYC Week</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="header-row">
+    <h1>FunEvents</h1>
+    <div class="header-meta">
+      <span id="week-label"></span>
+      <span id="newsletter-flag" class="flag"></span>
+      <span id="obsidian-flag" class="flag"></span>
+      <button id="hide-going" class="flag toggle-flag hidden"></button>
+    </div>
+  </div>
+  <div id="urgent-strip" class="urgent-strip hidden"></div>
+  <nav id="tabs">
+    <button class="tab active" data-tab="top">★ Top Picks</button>
+    <button class="tab" data-tab="week">This Week</button>
+    <button class="tab" data-tab="nextweek">Next Week</button>
+    <button class="tab" data-tab="new">Just Announced</button>
+    <button class="tab" data-tab="all">All Upcoming</button>
+  </nav>
+</header>
+
+<main id="event-list"></main>
+
+<aside id="chat-panel" class="hidden">
+  <div class="chat-header">
+    <div>
+      <div class="chat-title">Talk to your strategist</div>
+      <div class="chat-context" id="chat-context"></div>
+    </div>
+    <button id="chat-close" title="Close">✕</button>
+  </div>
+  <div id="chat-messages"></div>
+  <form id="chat-form">
+    <input id="chat-input" type="text" placeholder="Ask about this event, the scene, what to wear…" autocomplete="off">
+    <button type="submit">Send</button>
+  </form>
+</aside>
+
+<div id="reason-panel" class="hidden">
+  <div class="reason-head">
+    <span id="reason-title"></span>
+    <button id="reason-close" title="Close">✕</button>
+  </div>
+  <p class="reason-prompt">Why? One line helps the strategist learn your taste — it tunes next week's picks.</p>
+  <textarea id="reason-input" rows="3" placeholder="e.g. too far for a weeknight · loved the small-dinner format · vendor pitch, not real content"></textarea>
+  <div class="reason-actions">
+    <button id="reason-skip" class="btn">Skip</button>
+    <button id="reason-save" class="btn primary">Save</button>
+  </div>
+</div>
+
+<div id="toast" class="hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+# FunEvents source registry — EXAMPLE
+# Rename to sources.yaml and replace with your own organizers.
+#
+# fetchability:
+#   easy   = static/structured HTML or Luma/Eventbrite — plain fetch works
+#   medium = works with a browser User-Agent, light JS, or a known feed workaround
+#   hard   = needs headless browser, login, or app — fetch agent should use the
+#            listed workaround or surface a "check manually" note
+#
+# Global fetcher rules:
+#   - Identify honestly, throttle politely, and prefer official feeds (iCal/API)
+#     where offered; skip sources whose terms disallow automated access — the
+#     newsletter route below is the clean fallback.
+#   - Luma calendars support iCal subscribe — prefer that over scraping;
+#     Luma's structured discover data carries real guest counts, waitlist state, pricing.
+#   - When a source is blocked, do NOT fail silently: flag it on the dashboard.
+
+professional:
+  - name: Luma — Popular events in New York
+    url: https://luma.com/nyc
+    type: luma
+    fetchability: easy
+    notes: Highest-volume firehose of NYC tech/AI/startup events. Backbone source.
+
+  - name: Gary's Guide
+    url: https://www.garysguide.com/events
+    type: website
+    fetchability: easy
+    notes: Curated NYC tech/startup listings; demo nights are high-signal rooms.
+
+culture:
+  - name: Bryant Park — Picnic Performances
+    url: https://bryantpark.org/activities/picnic-performances
+    type: website
+    fetchability: easy
+    notes: Free outdoor concert series, summer. Prime Midtown lawn.
+
+  - name: The Frick Collection
+    url: https://www.frick.org/events
+    type: website
+    fetchability: medium
+    notes: Read the frick.trumba.com iCal feed instead of the rendered page.
+
+sports:
+  - name: NYRR Open Run
+    url: https://www.nyrr.org/openrun
+    type: website
+    fetchability: easy
+    notes: Free weekend group runs in city parks, all paces, volunteer-led.
+
+newsletters:
+  # Newsletter sources are Gmail search queries; label incoming mail and the
+  # weekly run's Gmail pass picks them up. Also the workaround for bot-walled
+  # sites: subscribe by email, read via Gmail instead of scraping.
+  - name: Example organizer newsletter
+    query: "from:events@example.org newer_than:14d"
+    type: newsletter
+    fetchability: easy
+    notes: Anything you give your events label (e.g. `Events`) in Gmail gets scored, including forwards.

@@ -1,0 +1,11 @@
+# Secrets — never commit. The Anthropic API key for the Talk feature lives in .env.
+.env
+
+# Installed dependencies
+node_modules/
+
+# Weekly-run archives (created at runtime)
+data/history/
+
+# macOS noise
+.DS_Store

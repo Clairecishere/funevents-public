@@ -1,0 +1,8 @@
+{
+  "_note": "OPTIONAL journal integration. Rename to config.json and set the path to a folder of dated daily notes (YYYY-MM-DD.md). The weekly fetch reads them read-only as the strongest preference signal; the dashboard and server warn loudly if the path goes stale after a machine switch.",
+  "obsidian": {
+    "vault_daily_path": "/path/to/your/daily-notes",
+    "note_date_offset_days": 1,
+    "note_filename_pattern": "YYYY-MM-DD"
+  }
+}

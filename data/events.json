@@ -1,0 +1,331 @@
+{
+  "generated_at": "2026-10-05T08:00:00-04:00",
+  "newsletters_scanned": true,
+  "_note": "SAMPLE DATA so the dashboard runs out of the box. Every event, organizer, venue, date, figure, and analysis in this file is fictional demo data invented for this template. The real file is produced by the weekly fetch agent (see DESIGN.md) and typically holds 150-250 scored events.",
+  "events": [
+    {
+      "id": "foundry-demo-night-2026-10-07",
+      "title": "Foundry Demo Night (No. 7)",
+      "organizer": "The Foundry Collective",
+      "datetime": "2026-10-07T18:00:00-04:00",
+      "end": "2026-10-07T21:00:00-04:00",
+      "venue": "The Glasshouse Annex, W 25th St",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/demo-night",
+      "description": "VC-curated demo night: eight early-stage teams give live product demos, followed by open founder/investor networking.",
+      "tags": [
+        "ai",
+        "demo-night",
+        "founders",
+        "investors"
+      ],
+      "goal": "professional",
+      "source": "luma",
+      "popularity": {
+        "score": 82,
+        "confidence": "high",
+        "signal": "402 registered / 450 cap, waitlist likely"
+      },
+      "score": 91,
+      "top_pick": true,
+      "urgency": true,
+      "wildcard": false,
+      "first_seen": "2026-10-05",
+      "just_announced": false,
+      "analysis": "The founder-density room of the week: demos do the filtering, so conversations start at 'what are you building' instead of small talk. Registration is at 90% of cap; if you want it, register today. Play: skip the first demo block and work the room during the mid-session break, while the investors are still fresh."
+    },
+    {
+      "id": "meridian-evening-salesroom-2026-10-08",
+      "title": "Meridian Auction House — Evening Salesroom, Open to the Public",
+      "organizer": "Meridian Auction House",
+      "datetime": "2026-10-08T10:00:00-04:00",
+      "end": null,
+      "venue": "Meridian Galleries, Madison Avenue",
+      "neighborhood": "Upper East Side",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/salesroom",
+      "description": "Live salesroom session, open to the public. Watch specialists work the phone banks as the lots move.",
+      "tags": [
+        "auction",
+        "art",
+        "salesroom",
+        "eye-training",
+        "access"
+      ],
+      "goal": "refinement",
+      "score": 88,
+      "top_pick": true,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-09-28",
+      "just_announced": false,
+      "popularity": {
+        "score": 70,
+        "confidence": "high",
+        "signal": "flagship sale week"
+      },
+      "analysis": "Not a preview but the actual salesroom, free to watch. The lesson is not the lots; it is the mechanics: how specialists pace the bids, when the phones enter, how a room decides what something is worth. Arrive 15 minutes early and sit near the phone bank."
+    },
+    {
+      "id": "riverside-jazz-lawn-2026-10-09",
+      "title": "Riverside Sessions: Jazz on the Lawn",
+      "organizer": "Riverside Parks Alliance",
+      "datetime": "2026-10-09T19:00:00-04:00",
+      "end": "2026-10-09T21:00:00-04:00",
+      "venue": "Riverside Park Lawn",
+      "neighborhood": "Upper West Side",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/riverside-jazz",
+      "description": "Free outdoor evening concert on the park lawn. Easy solo drop-in, bring a blanket.",
+      "tags": [
+        "outdoor",
+        "concert",
+        "free",
+        "jazz"
+      ],
+      "goal": "social",
+      "score": 74,
+      "top_pick": false,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-09-21",
+      "just_announced": false,
+      "popularity": {
+        "score": 65,
+        "confidence": "high",
+        "signal": "recurring free series"
+      },
+      "analysis": null
+    },
+    {
+      "id": "builders-backers-rooftop-2026-10-09",
+      "title": "Builders & Backers Rooftop Hour",
+      "organizer": "Northlight Ventures",
+      "datetime": "2026-10-09T17:30:00-04:00",
+      "end": "2026-10-09T20:30:00-04:00",
+      "venue": "The Ledger Rooftop, Ludlow St",
+      "neighborhood": "Lower East Side",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/rooftop",
+      "description": "Rooftop mixer aimed at early-stage founders and actively-deploying investors. Capped at 120.",
+      "tags": [
+        "founders",
+        "investors",
+        "networking",
+        "rooftop"
+      ],
+      "goal": "professional",
+      "score": 85,
+      "top_pick": true,
+      "urgency": true,
+      "wildcard": false,
+      "first_seen": "2026-10-05",
+      "just_announced": true,
+      "popularity": {
+        "score": 76,
+        "confidence": "estimated",
+        "signal": "capped room, announced today"
+      },
+      "analysis": "A small cap plus an investor-heavy list is the combination worth moving an evening for; rooftop formats stay conversational instead of loud-bar. Announced this morning and capped at 120, hence the urgency flag. Play: backers cluster in the first hour; arrive at open, not fashionably late."
+    },
+    {
+      "id": "harborside-open-run-2026-10-10",
+      "title": "Harborside Open Run — Saturday Morning",
+      "organizer": "Harborside Run Collective",
+      "datetime": "2026-10-10T10:00:00-04:00",
+      "end": null,
+      "venue": "Hudson River Greenway, Pier 45",
+      "neighborhood": "West Village",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/open-run",
+      "description": "Free Saturday-morning group run along the waterfront, all paces, volunteer-led, coffee social after.",
+      "tags": [
+        "running",
+        "free",
+        "waterfront",
+        "morning",
+        "social"
+      ],
+      "goal": "sports",
+      "score": 71,
+      "top_pick": false,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-09-14",
+      "just_announced": false,
+      "popularity": {
+        "score": 68,
+        "confidence": "high",
+        "signal": "recurring weekend run"
+      },
+      "analysis": null
+    },
+    {
+      "id": "letterpress-studio-night-2026-10-11",
+      "title": "Letterpress Studio Night: Print Your Own Broadside",
+      "organizer": "The Composing Room",
+      "datetime": "2026-10-11T14:00:00-04:00",
+      "end": "2026-10-11T17:00:00-04:00",
+      "venue": "The Composing Room studio, Long Island City",
+      "neighborhood": "Long Island City",
+      "borough": "Queens",
+      "price": "$40",
+      "url": "https://example.com/letterpress",
+      "description": "Three-hour hands-on introduction to letterpress printing: set type by hand and print a broadside to take home.",
+      "tags": [
+        "craft",
+        "workshop",
+        "hands-on",
+        "wildcard"
+      ],
+      "goal": "refinement",
+      "score": 80,
+      "top_pick": false,
+      "urgency": false,
+      "wildcard": true,
+      "first_seen": "2026-10-05",
+      "just_announced": true,
+      "popularity": {
+        "score": 55,
+        "confidence": "estimated",
+        "signal": "small class size"
+      },
+      "analysis": "Wildcard: deliberately outside the usual lane. Three hours of hand-set type is eye-training of a different kind, material intelligence instead of market intelligence. Worth $40 because you leave with an object and a skill, not just impressions; plan it as a proper half-day outing."
+    },
+    {
+      "id": "operators-breakfast-table-2026-10-13",
+      "title": "The Operators' Breakfast Table",
+      "organizer": "The Operators Guild",
+      "datetime": "2026-10-13T08:30:00-04:00",
+      "end": "2026-10-13T10:00:00-04:00",
+      "venue": "A members' library, Flatiron",
+      "neighborhood": "Flatiron",
+      "borough": "Manhattan",
+      "price": "Free (application)",
+      "url": "https://example.com/breakfast-table",
+      "description": "Curated 20-person breakfast for early-stage operators. Application-gated; one structured conversation, no panels.",
+      "tags": [
+        "operators",
+        "founders",
+        "curated",
+        "breakfast",
+        "salon"
+      ],
+      "goal": "professional",
+      "score": 83,
+      "top_pick": true,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-10-02",
+      "just_announced": false,
+      "popularity": {
+        "score": 72,
+        "confidence": "estimated",
+        "signal": "application-gated, 20 seats"
+      },
+      "analysis": "Twenty seats and an application beat a two-hundred-person mixer on every metric that matters: the format guarantees real conversation, and the gate does the curation for you. Apply the day you see it; small rooms fill from the waitlist. Play: bring one specific ask, prepared in advance. It lands better in a structured round than a stack of cards."
+    },
+    {
+      "id": "atrium-chamber-evening-2026-10-14",
+      "title": "Atrium Chamber Series II — Brahms & Ravel",
+      "organizer": "Atrium Chamber Players",
+      "datetime": "2026-10-14T19:30:00-04:00",
+      "end": null,
+      "venue": "St. Aurelia's Hall",
+      "neighborhood": "Upper West Side",
+      "borough": "Manhattan",
+      "price": "$35-95",
+      "url": "https://example.com/chamber",
+      "description": "Summer chamber series: Brahms Piano Quartet No. 1 and Ravel String Quartet. Earlier series dates have sold out.",
+      "tags": [
+        "classical",
+        "chamber",
+        "performing-arts"
+      ],
+      "goal": "refinement",
+      "score": 77,
+      "top_pick": false,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-09-07",
+      "just_announced": false,
+      "popularity": {
+        "score": 74,
+        "confidence": "high",
+        "signal": "prior series dates sold out"
+      },
+      "analysis": null
+    },
+    {
+      "id": "pier-sunset-yoga-2026-10-15",
+      "title": "Sunset Yoga on the Pier",
+      "organizer": "Waterfront Wellness Project",
+      "datetime": "2026-10-15T18:30:00-04:00",
+      "end": "2026-10-15T19:30:00-04:00",
+      "venue": "Pier 8 Lawn, Hudson waterfront",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/yoga",
+      "description": "Free Thursday-evening outdoor yoga on the pier lawn with river views. All levels, BYO mat.",
+      "tags": [
+        "yoga",
+        "outdoor",
+        "free",
+        "waterfront",
+        "evening"
+      ],
+      "goal": "sports",
+      "score": 69,
+      "top_pick": false,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-09-28",
+      "just_announced": false,
+      "popularity": {
+        "score": 60,
+        "confidence": "high",
+        "signal": "recurring free series"
+      },
+      "analysis": null
+    },
+    {
+      "id": "crosby-gallery-walk-2026-10-16",
+      "title": "Crosby Street Gallery Walk — Three Openings",
+      "organizer": "Crosby Street Art Alliance",
+      "datetime": "2026-10-16T18:00:00-04:00",
+      "end": "2026-10-16T21:00:00-04:00",
+      "venue": "Crosby St corridor (three galleries)",
+      "neighborhood": "SoHo",
+      "borough": "Manhattan",
+      "price": "Free",
+      "url": "https://example.com/gallery-walk",
+      "description": "Coordinated Friday openings across three neighboring galleries; artists present at two of the three.",
+      "tags": [
+        "art",
+        "gallery",
+        "opening",
+        "free"
+      ],
+      "goal": "refinement",
+      "score": 72,
+      "top_pick": false,
+      "urgency": false,
+      "wildcard": false,
+      "first_seen": "2026-10-03",
+      "just_announced": false,
+      "popularity": {
+        "score": 58,
+        "confidence": "estimated",
+        "signal": null
+      },
+      "analysis": null
+    }
+  ]
+}
